@@ -102,6 +102,7 @@ h2{font-size:1.65em}#pc,#pl,#sp{display:grid;grid-template-columns:repeat(2,minm
 @media(max-aspect-ratio:6/5) and (max-height:740px){#art{top:73%;width:53vh}#s0,#s6{padding-top:0}#s0>*{margin-bottom:.65em}}
 @media(max-aspect-ratio:6/5){.hu .ui{opacity:1;pointer-events:auto}#s6 .big{margin-bottom:.5em!important}#s6 .cta{gap:.65em}}
 #menu{max-height:80vh;overflow:auto}
+html,body,.sc{overscroll-behavior-y:none}
 </style></head><body>
 <div id="st">
 <svg id="art" aria-hidden="true" viewBox="-600 -500 1200 1000" fill="none">
@@ -193,6 +194,34 @@ const icons=['M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 17h8m-4-4v8','M4 21V12h4v9
 let cur=-1,fp=-1,gm=-1,menuOpen=false;
 function go(i){i=Math.max(0,Math.min(chapters.length-1,i));if(i===cur){$('#menu').hidden=true;return}cur=i;$$('.sc').forEach((s,k)=>s.classList.toggle('on',k===i));$('#pg').textContent=String(i+1).padStart(2,'0')+' / '+String(chapters.length).padStart(2,'0');$$('#dots button').forEach((b,k)=>b.classList.toggle('on',k===i));burst()}
 function burst(){ $('#st').dataset.page=cur;$('#progress').style.width=(cur+1)*100/chapters.length+'%';$('#menu').hidden=true;$('.sc.on').scrollTop=0 }
+/* 觸控翻頁：只有手勢開始時就已到達捲動邊界，才允許換頁。 */
+let swipe=null;
+function canReadMore(target,dir){
+ for(let el=target;el && el!==$('#st');el=el.parentElement){
+  if(el.scrollHeight<=el.clientHeight+1 || !/auto|scroll/.test(getComputedStyle(el).overflowY))continue;
+  if(dir>0 ? el.scrollHeight-el.clientHeight-el.scrollTop>2 : el.scrollTop>2)return true;
+ }
+ return false;
+}
+function swipeBlocked(){
+ return !$('#menu').hidden || $('#md').classList.contains('on') || !window.getSelection().isCollapsed;
+}
+document.addEventListener('touchstart',e=>{
+ swipe=null;
+ if(e.touches.length!==1 || swipeBlocked() || !e.target.closest('.sc.on') || e.target.closest('textarea,select,input'))return;
+ const t=e.touches[0];
+ swipe={page:cur,x:t.clientX,y:t.clientY,id:t.identifier,time:e.timeStamp,target:e.target,
+        next:!canReadMore(e.target,1),prev:!canReadMore(e.target,-1)};
+},{passive:true});
+document.addEventListener('touchcancel',()=>{swipe=null},{passive:true});
+document.addEventListener('touchend',e=>{
+ const s=swipe;
+ swipe=null;
+ if(!s || s.page!==cur || e.touches.length || swipeBlocked() || e.timeStamp-s.time>900)return;
+ const t=e.changedTouches[0],dy=s.y-t.clientY,dx=s.x-t.clientX,dir=dy>0?1:-1;
+ if(t.identifier!==s.id || Math.abs(dy)<Math.max(52,Math.abs(dx)*1.6))return;
+ if((dir>0?s.next:s.prev) && !canReadMore(s.target,dir))go(cur+dir);
+},{passive:true});
 $('#dots').innerHTML=Array.from({length:chapters.length},(_,i)=>`<button aria-label="${chapters[i]}" title="${chapters[i]}" data-i="${i}">${String(i+1).padStart(2,'0')}</button>`).join('');
 $('#dots').onclick=e=>{if(e.target.dataset.i)go(+e.target.dataset.i)};$('#pv').onclick=()=>go(cur-1);$('#nx').onclick=()=>go(cur+1);
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(b)b.blur()});
