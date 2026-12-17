@@ -29,18 +29,13 @@ h2,h3,p,ul{margin:0}ul{padding-left:1.2em}h2{font-size:2.2em;font-weight:800}h3{
 #m0{left:0;top:2%}#m1{right:0;top:2%}#m2{left:0;bottom:2%}#m3{right:0;bottom:2%}
 .tr{height:.3em;background:var(--ln);border-radius:1em}.tr i{display:block;height:100%;background:linear-gradient(90deg,var(--cy),var(--pu));width:var(--p);transition:width .8s}
 .stp{flex:1;text-align:center;border-radius:.8em!important}.stp.cur{box-shadow:0 0 1.4em var(--cy)}
-.tl{padding:.4em .7em;border:1px solid var(--ln);border-radius:.6em;opacity:.45;transition:.4s;text-align:center;font-size:.85em}.tl small{display:block;color:var(--mu);font-size:.75em}
-.tl.on{opacity:1;border-color:var(--gr);box-shadow:0 0 1.2em rgba(52,211,153,.45)}
-.fs{opacity:0;animation:up .6s forwards;animation-delay:calc(var(--d)*.35s);padding:.3em .7em;border-radius:.5em;background:rgba(139,92,246,.2);font-size:.85em}
-#fl{display:flex;align-items:center;gap:.4em;flex-wrap:wrap}#fl em{color:var(--cy);font-style:normal}#fl em:before{content:"➜"}
-.sl{display:block;font-size:.85em;margin-bottom:.35em}.sl input{width:100%;accent-color:var(--cy)}
 .bar{display:flex;align-items:center;gap:.6em;font-size:.85em;margin:.3em 0}.bar span{width:5.5em}.bar i{display:block;height:.9em;border-radius:1em;background:var(--bl);transition:width .8s}.bar i.ai{background:var(--gr)}
 .hb{height:.5em;border-radius:1em;background:linear-gradient(90deg,var(--cy),var(--pu));width:var(--w);margin:.5em 0;transition:width 1.2s}.sc:not(.on) .hb{width:0}
 .pl{cursor:pointer}.pl.on{border-color:var(--cy);box-shadow:0 0 1.4em rgba(0,229,255,.35)}
 table{width:100%;border-collapse:collapse;font-size:.85em}td,th{border-bottom:1px solid var(--ln);padding:.35em .5em;text-align:left;vertical-align:top}th{color:var(--cy);width:7em}
 .fg{margin-bottom:.45em}.fg>span{font-size:.8em;color:var(--mu)}.fg .chip{font-size:.78em;padding:.2em .75em}
 .fly{transition:all 1s ease-in;display:inline-block;margin:.2em}#rs.go .fly{transform:translate(8em,6em) scale(.1);opacity:0}
-.cta .btn{font-size:1.1em}.pz *{animation-play-state:paused!important}
+.cta .btn{font-size:1.1em}
 #bar{position:absolute;left:0;right:0;bottom:0;height:5.2cqw;display:flex;align-items:center;gap:.5em;padding:0 2cqw;background:linear-gradient(transparent,rgba(5,10,20,.92));z-index:5}
 #bar button{font:inherit;font-size:.78em;color:var(--mu);background:none;border:1px solid transparent;border-radius:.5em;padding:.25em .6em;cursor:pointer}
 #bar button:hover,#bar .on{color:var(--cy);border-color:var(--ln)}#dots{display:flex;gap:.3em;margin:0 auto 0 .5em}#pg{color:var(--cy);font-variant-numeric:tabular-nums}
@@ -52,7 +47,7 @@ table{width:100%;border-collapse:collapse;font-size:.85em}td,th{border-bottom:1p
 #st{width:100%;height:100dvh;aspect-ratio:auto;background:radial-gradient(ellipse at 78% 48%,#103784 0,transparent 51%),linear-gradient(115deg,#030916,#071633 78%,#030d22)}
 #st:before{content:'';position:absolute;inset:0;background:linear-gradient(#668fde10 1px,transparent 1px),linear-gradient(90deg,#668fde10 1px,transparent 1px);background-size:5vw 5vw;mask-image:linear-gradient(100deg,transparent,#000)}
 #art{position:absolute;left:73%;top:49%;width:min(71vw,130vh);transform:translate(-50%,-50%);mask-image:linear-gradient(90deg,transparent 6%,black 32%);opacity:.15;transition:opacity .55s}
-:is([data-page="0"],[data-page="7"]) #art{opacity:1}
+:is([data-page="0"],[data-page="6"]) #art{opacity:1}
 .layer{animation:lift 5s ease-in-out infinite alternate}.l1{animation-delay:-1s}.l2{animation-delay:-2s}.l3{animation-delay:-3s}@keyframes lift{to{transform:translateY(-16px)}}.signal{animation:current 6s linear infinite}@keyframes current{to{stroke-dashoffset:-990}}
 .sc,#bar,#md,header,#menu{font-size:min(1.14vw,2vh)}
 header{position:absolute;inset:0 5% auto;height:10%;display:flex;align-items:center;gap:1.3em;z-index:4}
@@ -60,21 +55,19 @@ button{cursor:pointer;color:inherit;background:none;border:0;font:inherit;paddin
 .brand{display:flex;align-items:center;gap:.55em;font-size:1.24em;font-weight:700;letter-spacing:.07em}
 header span{border-left:1px solid #6886a8;padding-left:1.4em;font-size:.88em;color:#bdcfe5;letter-spacing:.1em}
 #index{margin-left:auto;font-size:.92em}#menu{position:absolute;top:9%;right:4%;padding:.7em;background:#081831;border:1px solid var(--ln);border-radius:1em;z-index:8;box-shadow:0 1em 4em #010511}
-#menu button{display:block;padding:.58em 2em;text-align:left;width:100%}#menu button:hover,#depart button:hover,#index:hover{color:var(--cy);background:#14315c}
+#menu button{display:block;padding:.58em 2em;text-align:left;width:100%}#menu button:hover,#index:hover{color:var(--cy);background:#14315c}
 .sc{inset:10% 0 9%;padding:1vh 5vw 2vh;transition:.35s;overflow:auto;gap:.65em;transform:translateY(.7em)}
 .sc:not(.on){pointer-events:none}.sc>.k, .k{font-family:ui-monospace,monospace;letter-spacing:.12em}
 .sc>.k{text-transform:uppercase;display:flex;align-items:center;gap:1em;font-weight:600}
 .sc>.k:before{content:'';width:3.3em;height:2px;background:var(--cy)}
 h2{line-height:1.22;margin-bottom:.2em}
-#s0,#s7{justify-content:center;align-items:flex-start;text-align:left;padding-left:6%;gap:1.65em}
+#s0,#s6{justify-content:center;align-items:flex-start;text-align:left;padding-left:6%;gap:1.65em}
 #s0 h1{font:700 min(6.55vw,11.4vh)/1 Arial,sans-serif;letter-spacing:-.055em;margin:0}
 #s0 h1 span,.big{background:linear-gradient(100deg,#88f8ff,#49bdff 48%,#5079ff);background-clip:text;-webkit-background-clip:text;color:transparent}
 #s0 p{font-size:2em;letter-spacing:.06em;font-weight:600;margin-bottom:.45em}
-.on .rv{animation:up .58s both;animation-delay:.08s}.on .rv:nth-child(2){animation-delay:.16s}.on .rv:nth-child(3){animation-delay:.23s}.pz .rv,.pz .fs{animation:none;opacity:1;transform:none}
+.on .rv{animation:up .58s both;animation-delay:.08s}.on .rv:nth-child(2){animation-delay:.16s}.on .rv:nth-child(3){animation-delay:.23s}
 .btn,.chip{border-radius:.55em;padding:.5em 1em}.btn{background:linear-gradient(110deg,#2368ed,#276eff);box-shadow:0 .35em 1.4em #064ac540}
 .btn:hover{background:#418fff}#s0 .row button{font-size:1.1em;padding:.83em 1.65em;font-weight:600}
-#depart{display:flex;align-items:center;gap:1.5em;color:#ccdef7;margin-top:1.4em;font-size:.94em}
-#depart span{color:var(--mu);padding-right:1.5em;border-right:1px solid var(--ln)}
 #bar{height:9%;padding:0 5%;gap:.8em;background:#040c1dc9;border-top:1px solid #8ebcff29}
 #progress{position:absolute;left:0;top:-1px;height:2px;background:linear-gradient(90deg,#276aff,#75faff);transition:width .4s}
 #bar :is(#pv,#nx){border:1px solid var(--ln);border-radius:50%;width:2em;height:2em;padding:0;font-size:1.15em;color:white}
@@ -86,31 +79,28 @@ h2{line-height:1.22;margin-bottom:.2em}
 #pd{display:grid;align-content:center;padding:1.6em}#sd{position:relative;padding:2em;font-size:1.12em;min-height:13em}
 #sd ul{line-height:1.9}#sd aside{position:absolute;top:2em;right:3%;width:40%;padding:1.5em;background:#1877ec20;border-left:2px solid var(--cy)}aside div{margin-bottom:1em}
 #sd p{width:52%}.mod{padding:1.6em}.ring{min-height:19em}.ring svg{pointer-events:none}
-#sn,#tl{gap:.4em}#tl{display:grid;grid-template-columns:repeat(3,1fr)}.tl{opacity:.7}.tl small{font-size:.85em}
-#s4>.row>div:first-child{overflow:auto}.bar b{white-space:nowrap}.bar i{flex-shrink:1}.bar span{flex-shrink:0}
-#s7 .big{max-width:55%;font-size:4.2em;overflow-wrap:anywhere}#s7 .row:not(.cta){display:none}#s7 p{max-width:60%}#s7 .cta{flex-wrap:wrap}
-#art{top:45%}#s7 p.k{font-size:1em!important;letter-spacing:.03em}#s7 .big{font-size:3.85em}#s7 .cta{max-width:51%}.sl input{margin-inline:0}
+.bar b{white-space:nowrap}.bar i{flex-shrink:1}.bar span{flex-shrink:0}
+#s6 .big{max-width:55%;font-size:4.2em;overflow-wrap:anywhere}#s6 .row:not(.cta){display:none}#s6 p{max-width:60%}#s6 .cta{flex-wrap:wrap}
+#art{top:45%}#s6 p.k{font-size:1em!important;letter-spacing:.03em}#s6 .big{font-size:3.85em}#s6 .cta{max-width:51%}.sl input{margin-inline:0}
 #s1{gap:1.1em}#pd{background:linear-gradient(110deg,#113165eb,#0a1930e6)}
 @media(max-aspect-ratio: 6/5){
 .sc,#bar,#md,header,#menu{font-size:clamp(14px,2.2vw,19px)}
 .sc{display:block;inset:8% 0 9%;padding-bottom:2em}.sc>*{margin-bottom:1em}
-header{height:8%}header span,#dots,#bar :is(#au,#fs,#rp,#hu){display:none}#bar{justify-content:space-between;gap:.2em}
+header{height:8%}header span,#dots,#bar :is(#au,#fs,#rp,#hu){display:none}#bar{justify-content:center;gap:1.5em}
 #art{width:min(135vw,65vh);left:50%;top:69%;mask-image:linear-gradient(transparent,black 24%,black 83%,transparent)}
-#s0,#s7{padding:2vh 5vw}#s0 h1{font-size:min(12vw,7vh);margin:1.5vh 0}
-#s0 p,#s7 p{font-size:1.3em!important;max-width:none;margin-bottom:1em}
-#s0 .row button,#s7 .cta button{font-size:1em;padding:.7em 1em}
-#depart{gap:0;justify-content:space-between}#depart span{padding-right:.7em}
-#s7 .big{max-width:none;font-size:9vw}#s7 .cta{max-width:none}#s7 p.k,#s7 p.mu{display:none}
+#s0,#s6{padding:2vh 5vw}#s0 h1{font-size:min(12vw,7vh);margin:1.5vh 0}
+#s0 p,#s6 p{font-size:1.3em!important;max-width:none;margin-bottom:1em}
+#s0 .row button,#s6 .cta button{font-size:1em;padding:.7em 1em}
+#s6 .big{max-width:none;font-size:9vw}#s6 .cta{max-width:none}#s6 p.k,#s6 p.mu{display:none}
 h2{font-size:1.65em}#pc,#pl,#sp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:.6em!important}
 .pc,.pl{padding:.75em;font-size:.9em}.pl .row{gap:.1em;flex-wrap:wrap}.pc h3{font-size:1.1em}
-.sc>.row,#pdt>.row{flex-wrap:wrap}#s4>.row,#s6>.g,#pdt>.row{display:grid;grid-template-columns:100%}
-#s4>.row>div:first-child{overflow:visible}#sn .chip{padding:.45em .6em}
+.sc>.row,#pdt>.row{flex-wrap:wrap}#s5>.g,#pdt>.row{display:grid;grid-template-columns:100%}
 #sd{padding:1em;font-size:1em}#sd aside{position:static;width:100%;padding:1em;margin-top:.7em}#sd p{width:auto}
 .ring svg{display:none}#mds{display:grid;grid-template-columns:1fr 1fr;gap:.6em}.mod,.hub{position:static;width:100%;transform:none;padding:1em}.hub{margin-top:1em}
 #md .card{width:92%;max-height:90%;overflow:auto}td{min-width:10em}th{min-width:5em}.fg .row{gap:.55em}.fg .chip{font-size:.95em}.fg>span{font-size:1em}
 }
-@media(max-aspect-ratio:6/5) and (max-height:740px){#art{top:73%;width:53vh}#s0,#s7{padding-top:0}#s0>*{margin-bottom:.65em}#depart{margin-top:0}}
-@media(max-aspect-ratio:6/5){.hu .ui{opacity:1;pointer-events:auto}#s7 .big{margin-bottom:.5em!important}#s7 .cta{gap:.65em}}
+@media(max-aspect-ratio:6/5) and (max-height:740px){#art{top:73%;width:53vh}#s0,#s6{padding-top:0}#s0>*{margin-bottom:.65em}}
+@media(max-aspect-ratio:6/5){.hu .ui{opacity:1;pointer-events:auto}#s6 .big{margin-bottom:.5em!important}#s6 .cta{gap:.65em}}
 #menu{max-height:80vh;overflow:auto}
 </style></head><body>
 <div id="st">
@@ -123,8 +113,7 @@ h2{font-size:1.65em}#pc,#pl,#sp{display:grid;grid-template-columns:repeat(2,minm
 <div class="k rv">ENTERPRISE AI PROGRAM</div>
 <h1 class="rv">AI<br><span>Transformation</span></h1>
 <p class="rv">從工具學習，走向組織落地。</p>
-<div class="row rv ui"><button class="btn" onclick="go(1)">開始探索　 →</button><button class="chip" onclick="go(6)">企業需求診斷　↗</button></div>
-<div id="depart" class="ui"></div>
+<div class="row rv ui"><button class="btn" onclick="go(1)">開始探索　 →</button><button class="chip" onclick="go(5)">企業需求診斷　↗</button></div>
 </section>
 <section class="sc" id="s1"><div class="k">The Four Challenges</div><h2>企業的 AI 焦慮：四大常見痛點</h2>
  <div class="ui" id="pc" style="display:grid;grid-template-columns:repeat(4,1fr);gap:1em"></div>
@@ -142,30 +131,17 @@ h2{font-size:1.65em}#pc,#pl,#sp{display:grid;grid-template-columns:repeat(2,minm
  <div class="card ui g" id="sd"></div>
  <div class="row"><button class="btn ui" id="ap">完整演示</button><p style="font-size:1.3em;font-weight:700">從企業需求出發，讓每一堂 AI 課程都與實際工作產生連結。</p></div></section>
 
-<section class="sc" id="s4"><div class="k">AI Workflow Lab</div><h2>企業 AI 應用實驗室</h2>
- <div class="row g" style="align-items:stretch">
-  <div class="ui" style="flex:1.05;display:flex;flex-direction:column;gap:.6em;min-height:0">
-   <div class="row wr" id="sn"></div><div class="row wr" id="tl"></div>
-   <div class="card"><p class="k" id="sx"></p><div id="fl"></div><p id="so" style="margin-top:.5em"></p></div>
-   <div class="row" style="align-items:stretch;font-size:.8em"><div class="card g"><b class="mu">Traditional Workflow</b><ul><li>人工蒐集資訊</li><li>手動整理資料</li><li>重複製作文件</li><li>人工檢查及追蹤</li></ul></div><div class="card g"><b style="color:var(--gr)">AI-assisted Workflow</b><ul><li>AI 輔助資訊蒐集與整理</li><li>範本及 Prompt 產出初稿</li><li>整合工作流程</li><li>保留人工審核與必要自動化</li></ul></div></div>
-  </div>
-  <div class="card ui g" style="overflow:auto"><h3>工時試算</h3><div id="sl" style="margin-top:.5em"></div>
-   <div class="row" style="margin:.4em 0"><button class="btn" id="cb">開始比較</button><button class="chip" id="cr">重置模擬</button></div><div id="rc"></div>
-   <p class="mu" style="font-size:.72em;margin-top:.4em">原始＝次數×原始分鐘÷60；AI 輔助後＝次數×（AI 分鐘＋審核分鐘）÷60；節省＝原始－AI 輔助後；比例＝節省÷原始×100%。</p>
-   <p class="warn">示範情境試算｜非實際企業導入成效。AI 輸出仍須人工審核，並先確認資料安全規範。</p></div>
- </div></section>
-
-<section class="sc" id="s5"><div class="k">Find Your AI Journey</div><h2>四大企業 AI 課程方案</h2>
+<section class="sc" id="s4"><div class="k">Find Your AI Journey</div><h2>四大企業 AI 課程方案</h2>
  <div class="ui" id="pl" style="display:grid;grid-template-columns:repeat(4,1fr);gap:1em"></div>
  <div class="card ui g" id="pdt" style="overflow:auto"></div>
  <div class="row ui"><button class="btn" id="cmp">比較已勾選方案</button><p class="mu" id="cmn" style="font-size:.85em"></p></div></section>
 
-<section class="sc" id="s6"><div class="k">Build Your AI Transformation</div><h2>企業客製化課程規劃：AI 需求診斷</h2>
+<section class="sc" id="s5"><div class="k">Build Your AI Transformation</div><h2>企業客製化課程規劃：AI 需求診斷</h2>
  <div class="row g" style="align-items:stretch"><div class="card ui" style="flex:1.1;overflow:auto" id="fm"></div><div class="card ui g" style="overflow:auto" id="rs"></div></div>
  <div class="row ui wr"><button class="btn" id="gen">產生企業 AI 課程建議</button><button class="chip" id="rst">重新評估</button><button class="chip" id="cp">複製課程建議摘要</button><button class="chip" id="bk6">返回課程方案比較</button><button class="chip" id="bm">前往預約需求會議</button></div>
  <p class="warn">初步課程需求評估｜實際課程內容以企業需求會議後確認為準。</p></section>
 
-<section class="sc ct" id="s7">
+<section class="sc ct" id="s6">
  <p class="mu rv" style="--d:0">個人 → 部門 → 工作流程 → 企業組織</p>
  <div class="row rv" style="--d:1;font-size:1.2em"><span class="chip">人才能力建立</span><span class="chip">多元工具整合</span><span class="chip">工作流程落地</span><span class="chip">組織成果擴散</span></div>
  <h1 class="big rv" style="--d:3;margin:0">AI TRANSFORMATION</h1>
@@ -176,7 +152,7 @@ h2{font-size:1.65em}#pc,#pl,#sp{display:grid;grid-template-columns:repeat(2,minm
 </section>
 
 <nav id="menu" hidden></nav><div id="bar"><div id="progress"></div><button id="pv" aria-label="上一頁">←</button><span id="pg"></span><button id="nx" aria-label="下一頁">→</button><div id="dots"></div>
-<button id="au">音效：關</button><button id="hu">隱藏面板</button><button id="pz">暫停動畫</button><button id="rp">重播</button><button id="dm">Demo</button><button id="fs">全螢幕</button></div>
+<button id="au">音效：關</button><button id="hu">隱藏面板</button><button id="rp">重播</button><button id="fs">全螢幕</button></div>
 <div id="md"><div class="card"><h3 id="mt"></h3><p class="mu" id="mn" style="font-size:.85em"></p><textarea id="mx" readonly rows="9"></textarea><div class="row"><button class="btn" id="mc">複製</button><button class="chip" id="mz">關閉</button></div></div></div>
 </div>
 <script>
@@ -197,12 +173,6 @@ const M=[{t:'人才與素養',e:'People & Literacy',d:['建立企業共同的 AI
 const ST=[{t:'企業準備',d:['了解企業現況','盤點現有工作流程','初步確認轉型需求']},{t:'需求會議',d:['了解企業實際痛點','確認課程參與對象及職能','討論企業預期成果']},
 {t:'量身編製',d:['依照企業需求設計課程','規劃適合的 AI 工具與應用情境','設計符合企業工作內容的實作題目','彈性安排課程時數與授課天數']},
 {t:'開課實作',d:['講師進行實際操作示範','學員跟隨操作並完成實作','將 AI 工具結合企業真實工作情境']},{t:'成果與導入',d:['彙整學員實作成果','將課程成果延伸至企業日常工作','提出後續應用與導入方向']}];
-const T=['ChatGPT','Gemini','Claude','NotebookLM','Codex','GAS'],TD=['文字與內容生成、資料整理、工作流程規劃','日常辦公應用、文件及內容產出、資訊彙整','長篇文件閱讀、資訊分析、內容整理與優化','企業知識整理、文件資訊彙整','程式開發輔助、網頁及工具開發','工作流程自動化、Google Workspace 整合'];
-const SCS=[{n:'行政',d:'會議紀錄、文件整理與通知',t:[0,2,5],f:['會議錄音或逐字稿','Claude 整理重點','ChatGPT 擬待辦','GAS 通知'],o:'會議紀錄、待辦清單、通知信'},
-{n:'人資',d:'教育訓練及內部知識整理',t:[3,1,0],f:['制度與教材文件','NotebookLM 彙整','Gemini 產出內容','ChatGPT 擬問答'],o:'內部知識庫、訓練教材、FAQ'},
-{n:'業務',d:'客戶資料整理、提案及報價流程',t:[0,2,1],f:['客戶資料與需求','Claude 分析','ChatGPT 提案初稿','人工確認報價'],o:'客戶摘要、提案初稿、報價流程清單'},
-{n:'行銷',d:'品牌定位、文案及視覺企劃',t:[0,1,2],f:['品牌資料','ChatGPT 發想定位','Gemini 文案與視覺企劃','人工審稿'],o:'品牌定位文件、文案、視覺企劃'},
-{n:'管理',d:'OKR、專案追蹤與 Dashboard',t:[0,5,4],f:['OKR 與專案資料','ChatGPT 規劃指標','GAS／Codex 建立追蹤工具','Dashboard 檢視'],o:'OKR 追蹤表、Dashboard、提醒流程'}];
 const P=[{n:'6 小時企業自費包班',h:6,pos:'AI 入門與基礎實作',who:'初步接觸 AI 的企業團隊',ft:['適合初步接觸 AI 的企業團隊','實作時間占整體課程 50%','建立共同的 AI 使用基礎'],c:['AI 工具入門與 Prompt 基礎','文件與資料整理實戰','NotebookLM 企業知識整理','資訊彙整與辦公內容產出','建立個人 AI 工作流程'],o:['文件知識助手','可應用於日常工作的 AI 流程'],tl:'AI 工具與 Prompt 方法、NotebookLM'},
 {n:'12 小時企業管理者體驗營',h:12,pos:'AI × OKR × 管理自動化',who:'企業主、管理者及各階主管',ft:['聚焦企業經營與管理情境','結合 GAS、Excel、AI 與 OKR','適合企業主、管理者及各階主管'],c:['AI 時代的管理新思維','企業年度 OKR 規劃與設計','AI 輔助制定 OKR 專案計畫','GAS 自動化核心實作','管理者 Dashboard 建立與應用','Email、LINE 通知流程的規劃與實作'],o:['管理追蹤 Dashboard','OKR 專案管理流程','自動化通知及資訊追蹤應用'],tl:'GAS、Excel、AI 工具',note:'LINE 通知依可行的整合方式規劃；若無實際串接環境，僅展示模擬流程。'},
 {n:'12 小時企業自費包班',h:12,pos:'AI 工具整合與工作流程落地',who:'需要部門實作應用的企業團隊',ft:['著重實作及部門應用','結合多元 AI 工具','依企業工作需求設計實作情境'],c:['AI 工作流程與 Prompt 基礎','品牌定位與內容企劃','品牌視覺與設計資產','知識整理與商業簡報','成果整合與雲端協作','成果發表與導入建議'],o:['部門 AI 實作案例','可供企業使用的內容及工作流程成果'],tl:'多元 AI 工具（依實作情境選用）'},
@@ -213,27 +183,23 @@ DR=['AI 基礎能力建立','行政與文書效率提升','企業知識整理','
 const AW=[[0,3,0,0],[0,3,0,0],[1,0,1,0],[0,0,2,0],[0,0,1,2]],LW=[[2,0,0,0],[2,0,0,0],[0,0,1,0],[0,0,1,2]],
 DW=[[2,0,0,0],[2,0,0,0],[1,0,1,0],[0,0,3,0],[0,3,0,0],[0,2,1,0],[0,0,1,3]],PW=[[1,0,0,1],[1,0,0,0],[0,0,2,0],[0,1,1,1]];
 const CF=['參與對象、人數與職能分布','現行工作流程與優先處理的 1～2 項任務','資料安全規範與人工審核機制','期望的實作成果與追蹤方式','課程時數、天數與授課時間安排'];
-SCS.splice(4,0,{n:'財務',d:'對帳差異整理',t:[1,0],f:['去識別化對帳表','Gemini 比對欄位','ChatGPT 草擬差異說明','財務人員核對原始憑證'],o:'待核對清單、差異說明草稿'});
-$('#depart').innerHTML='<span>部門應用</span>'+SCS.map((s,i)=>`<button onclick="rScn(${i});go(4)">${s.n}</button>`).join('');
-const chapters=['課程首頁','企業痛點','轉型核心','合作流程','應用實驗室','課程方案','需求診斷','預約會議'];
-$('#menu').innerHTML=chapters.map((x,i)=>`<button onclick="go(${i})">0${i}　${x}</button>`).join('');
+const chapters=['課程首頁','企業痛點','轉型核心','合作流程','課程方案','需求診斷','預約會議'];
+$('#menu').innerHTML=chapters.map((x,i)=>`<button onclick="go(${i})">0${i+1}　${x}</button>`).join('');
 document.addEventListener('click',e=>{if(!e.target.closest('#index'))$('#menu').hidden=true});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#menu').hidden=true});
 const icons=['M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 17h8m-4-4v8','M4 21V12h4v9zm6 0V3h4v18zm6 0V8h4v13z','M3 8V3h6v5zM15 21v-5h6v5zM9 5h9v7m-4-4 4 4 4-4M15 19H6v-7','M2 20h20M3 15l6-7 5 5 7-10M14 3h7v7'].map(d=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="${d}"/></svg>`);
 
 /* ===== 導覽 ===== */
-let cur=-1,paused=false,demoT=0,fp=-1,gm=-1,menuOpen=false;
-function go(i){i=Math.max(0,Math.min(7,i));if(i===cur){$('#menu').hidden=true;return}cur=i;$$('.sc').forEach((s,k)=>s.classList.toggle('on',k===i));$('#pg').textContent=String(i+1).padStart(2,'0')+' / 08';$$('#dots button').forEach((b,k)=>b.classList.toggle('on',k===i));burst()}
-function burst(){ $('#st').dataset.page=cur;$('#progress').style.width=(cur+1)*12.5+'%';$('#menu').hidden=true;$('.sc.on').scrollTop=0 }
-$('#dots').innerHTML=Array.from({length:8},(_,i)=>`<button aria-label="${chapters[i]}" title="${chapters[i]}" data-i="${i}">${String(i+1).padStart(2,'0')}</button>`).join('');
+let cur=-1,fp=-1,gm=-1,menuOpen=false;
+function go(i){i=Math.max(0,Math.min(chapters.length-1,i));if(i===cur){$('#menu').hidden=true;return}cur=i;$$('.sc').forEach((s,k)=>s.classList.toggle('on',k===i));$('#pg').textContent=String(i+1).padStart(2,'0')+' / '+String(chapters.length).padStart(2,'0');$$('#dots button').forEach((b,k)=>b.classList.toggle('on',k===i));burst()}
+function burst(){ $('#st').dataset.page=cur;$('#progress').style.width=(cur+1)*100/chapters.length+'%';$('#menu').hidden=true;$('.sc.on').scrollTop=0 }
+$('#dots').innerHTML=Array.from({length:chapters.length},(_,i)=>`<button aria-label="${chapters[i]}" title="${chapters[i]}" data-i="${i}">${String(i+1).padStart(2,'0')}</button>`).join('');
 $('#dots').onclick=e=>{if(e.target.dataset.i)go(+e.target.dataset.i)};$('#pv').onclick=()=>go(cur-1);$('#nx').onclick=()=>go(cur+1);
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(b)b.blur()});
 addEventListener('keydown',e=>{const t=e.target;if(t.matches("input")||e.key===" "&&t.matches("button"))return;if($('#md').classList.contains('on')){if(e.key=='Escape')$('#md').classList.remove('on');return}
- const k=e.key;if(k=='ArrowRight'||k==' '||k=='PageDown')go(cur+1);else if(k=='ArrowLeft'||k=='PageUp')go(cur-1);else if(k=='Home')go(0);else if(k=='End')go(7);else return;e.preventDefault()});
+ const k=e.key;if(k=='ArrowRight'||k==' '||k=='PageDown')go(cur+1);else if(k=='ArrowLeft'||k=='PageUp')go(cur-1);else if(k=='Home')go(0);else if(k=='End')go(chapters.length-1);else return;e.preventDefault()});
 $('#hu').onclick=e=>{document.body.classList.toggle('hu');e.target.textContent=document.body.classList.contains('hu')?'顯示面板':'隱藏面板'};
-$('#pz').onclick=e=>{paused=!paused;document.body.classList.toggle('pz',paused);e.target.textContent=paused?'繼續動畫':'暫停動畫'};
 $('#rp').onclick=()=>{const s=$$('.sc')[cur];s.classList.remove('on');void s.offsetWidth;s.classList.add('on');burst()};
-$('#dm').onclick=e=>{if(demoT){clearInterval(demoT);demoT=0;e.target.classList.remove('on');e.target.textContent='Demo'}else{e.target.classList.add('on');e.target.textContent='Demo 中';if(cur==7)go(0);demoT=setInterval(()=>{if(cur<7)go(cur+1);else{clearInterval(demoT);demoT=0;e.target.classList.remove('on');e.target.textContent='Demo'}},9000)}};
 $('#fs').onclick=()=>{try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})}catch(_){}};
 let au;$('#au').onclick=e=>{try{if(!au){const c=new(window.AudioContext||window.webkitAudioContext)(),o=c.createOscillator(),g=c.createGain();o.frequency.value=55;g.gain.value=0;o.connect(g);g.connect(c.destination);o.start();au={c,g,on:false}}au.on=!au.on;au.c.resume();au.g.gain.setTargetAtTime(au.on?.04:0,au.c.currentTime,.3);e.target.textContent=au.on?'音效：開':'音效：關'}catch(_){e.target.textContent='音效不可用'}};
 /* ===== 共用：彈窗與複製 ===== */
@@ -260,19 +226,7 @@ function rS4(){$('#sp').innerHTML=ST.map((s,i)=>`<button class="chip stp${i<=as?
  const pl=[...S.pains].sort().map(i=>PD[i].t).join('、');$('#sd').innerHTML=`<h3>STEP 0${as+1}｜${ST[as].t}</h3>${ul(ST[as].d)}<aside><div class="k">實作範例　／　會議紀錄</div>${['選一份去識別化的逐字稿，記下目前整理紀錄所需的時間。','確認誰需要摘要、誰負責核對，以及哪些資訊不能上傳。','設計包含決議、負責人與期限的紀錄範本。','用同一份逐字稿產生摘要，逐項核對決議與待辦事項。','比較前後作業時間與漏列項目，修訂範本後交給團隊試用。'][as]}</aside><p class="warn" style="margin-top:.5em">已選痛點：${pl||'尚未選擇'}${pl&&(as==1||as==2)?'｜將於此階段進一步釐清，並對應到課程設計與實作題目':''}</p>`}
 $('#sp').onclick=e=>{const b=e.target.closest('.stp');if(b){as=+b.dataset.i;rS4()}};
 $('#ap').onclick=e=>{if(aT){clearInterval(aT);aT=0;e.target.textContent='完整演示';return}as=0;rS4();e.target.textContent='停止演示';aT=setInterval(()=>{if(as<4){as++;rS4()}else{clearInterval(aT);aT=0;$('#ap').textContent='完整演示'}},2600)};
-/* ===== Scene 5 實驗室＋試算 ===== */
-let sn=0,cmpd=false;const SL=[['n','每月任務執行次數',0,200,20,'次'],['a','原始單次作業時間',0,480,60,'分鐘'],['b','AI 輔助後單次作業時間',0,480,25,'分鐘'],['r','額外人工審核時間',0,120,10,'分鐘']],V={};
-function rScn(i){sn=i;const s=SCS[i];$('#sn').innerHTML=SCS.map((x,k)=>`<button class="chip${k==i?' on':''}" data-i="${k}">${x.n}</button>`).join('');
- $('#tl').innerHTML=T.map((x,k)=>`<div class="tl${s.t.includes(k)?' on':''}"><b>${x}</b><small>${TD[k].split('、')[0]}</small></div>`).join('');
- $('#sx').textContent=s.n+'｜'+s.d+'（示範情境，非實際串接外部 AI 平台）';$('#fl').innerHTML=s.f.map((x,k)=>`<span class="fs" style="--d:${k}">${x}</span>`).join('<em></em>');
- $('#so').innerHTML='建議工具：'+s.t.map(k=>T[k]).join('、')+'<br>可能產出：'+s.o}
-$('#sn').onclick=e=>{const b=e.target.closest('.chip');if(b)rScn(+b.dataset.i)};
-$('#sl').innerHTML=SL.map(s=>{V[s[0]]=s[4];return`<label class="sl">${s[1]}：<b id="v${s[0]}">${s[4]}</b> ${s[5]}<input type="range" min="${s[2]}" max="${s[3]}" value="${s[4]}" data-k="${s[0]}"></label>`}).join('');
-function upd(){const{n,a,b,r}=V,o=n*a/60,x=n*(b+r)/60,sv=o-x,pc=o>0?sv/o*100:null,m=Math.max(o,x,.01),c=sv>0?'var(--gr)':sv<0?'var(--or)':'var(--tx)';
- $('#rc').innerHTML=!cmpd?'<p class="mu">調整參數後，按「開始比較」查看結果。</p>':`<div class="bar"><span>原始</span><i style="width:${o/m*100}%"></i><b>${f(o)} 小時</b></div><div class="bar"><span>AI 輔助後</span><i class="ai" style="width:${x/m*100}%"></i><b>${f(x)} 小時</b></div><p>每月預估${sv<0?'增加':'節省'}工時：<b style="color:${c}">${f(Math.abs(sv))} 小時</b>${sv==0?'（無變化）':''}</p><p>預估工時變化比例：<b style="color:${c}">${pc===null?'不適用':f(pc)+'%'}</b> <span class="mu" style="font-size:.8em">（節省為正、增加為負）</span></p>`}
-$('#sl').oninput=e=>{const k=e.target.dataset.k;V[k]=+e.target.value;$('#v'+k).textContent=V[k];if(cmpd)upd()};
-$('#cb').onclick=()=>{cmpd=true;upd()};$('#cr').onclick=()=>{cmpd=false;SL.forEach(s=>{V[s[0]]=s[4];$('#v'+s[0]).textContent=s[4];$(`input[data-k=${s[0]}]`).value=s[4]});upd()};
-/* ===== Scene 6 方案 ===== */
+/* ===== Scene 5 方案 ===== */
 let ap=0,cs=new Set(),pm6='d';
 function rPl(){$('#pl').innerHTML=P.map((p,i)=>`<div class="card pl${i==ap&&pm6=='d'?' on':''}" data-i="${i}"><div class="row" style="justify-content:space-between"><b style="font-size:2.1em;color:var(--cy)">${p.h}<small style="font-size:.4em"> 小時</small></b><label class="mu" style="font-size:.8em"><input type="checkbox" data-c="${i}" ${cs.has(i)?'checked':''}> 比較</label></div><div class="hb" style="--w:${p.h/30*100}%"></div><h3>方案${'一二三四'[i]}｜${p.n}</h3><p class="mu" style="font-size:.85em">${p.pos}</p></div>`).join('');
  $('#cmn').textContent=`已勾選 ${cs.size} 項（至少 2 項可比較）。預期成果以雙方確認的課程內容為準，不代表保證成果。`;
@@ -281,7 +235,7 @@ function rPl(){$('#pl').innerHTML=P.map((p,i)=>`<div class="card pl${i==ap&&pm6=
  else{const p=P[ap];$('#pdt').innerHTML=`<div class="row" style="align-items:flex-start;gap:1.6em"><div class="g"><h3 style="color:var(--cy)">特色</h3>${ul(p.ft)}<p class="mu" style="margin-top:.4em;font-size:.85em">工具：${p.tl}</p></div><div class="g" style="flex:1.5"><h3 style="color:var(--cy)">課程內容</h3>${ul(p.c)}</div><div class="g"><h3 style="color:var(--cy)">預期成果</h3>${ul(p.o)}</div></div>${p.note?`<p class="warn" style="margin-top:.4em">${p.note}</p>`:''}`}}
 $('#pl').onclick=e=>{const c=e.target.closest('input');if(c){c.checked?cs.add(+c.dataset.c):cs.delete(+c.dataset.c);rPl();return}const b=e.target.closest('.pl');if(b){ap=+b.dataset.i;pm6='d';rPl()}};
 $('#cmp').onclick=()=>{if(cs.size<2){$('#cmn').textContent='請先勾選至少 2 個方案再比較。';return}pm6='c';rPl()};
-/* ===== Scene 7 診斷 ===== */
+/* ===== Scene 6 診斷 ===== */
 let rcd=null;
 function grp(id,arr,has,set){const el=$('#'+id);el.innerHTML=arr.map((x,i)=>`<button class="chip${has(i)?' on':''}" data-i="${i}">${x}</button>`).join('');el.onclick=e=>{const b=e.target.closest('.chip');if(b){set(+b.dataset.i);grp(id,arr,has,set)}}}
 function rF(){if(!$('#g_ind')){$('#fm').innerHTML=[['ind','企業產業類型（僅供參考，不影響推薦，也不代表符合補助資格）'],['aud','主要參與對象'],['lv','目前 AI 應用程度'],['pn','目前面臨的痛點（可複選，已帶入 企業痛點頁的選擇）'],['dr','期望導入的方向（可複選）'],['hr','預計課程時數']].map(g=>`<div class="fg"><span>${g[1]}</span><div class="row wr" id="g_${g[0]}"></div></div>`).join('')}
@@ -298,9 +252,9 @@ $('#gen').onclick=()=>{const L=cond();if(!rec()){$('#rs').innerHTML='<p class="w
  $('#rs').classList.remove('go');$('#rs').innerHTML='<p class="k">需求節點聚合中…</p>'+L.map(x=>`<span class="chip fly">${x.length>18?x.slice(0,18)+'…':x}</span>`).join('');void $('#rs').offsetWidth;$('#rs').classList.add('go');
  setTimeout(()=>{const r=rec();if(!r)return;const p=P[r.top];$('#rs').classList.remove('go');$('#rs').innerHTML=`<p class="k">初步建議方案</p><h3 style="font-size:1.4em;color:var(--cy)">${p.n}</h3><p class="mu">${p.pos}${r.alt>=0?'｜另可評估：'+P[r.alt].n:''}</p><p style="margin-top:.4em"><b>建議重點：</b>${p.c.slice(0,4).join('、')}</p><p><b>推薦工具與應用：</b>${p.tl}</p><p><b>預期實作成果：</b>${p.o.join('、')}</p><p><b>需求會議建議確認：</b></p>${ul(CF)}${notes(r).map(x=>`<p class="warn">${x}</p>`).join('')}<div style="margin-top:.4em">${r.sc.map((v,i)=>`<div class="bar"><span style="width:9em">${P[i].h}h ${i==1?'管理者':i==3?'補助案':'包班'}</span><i style="width:${v*8}px;max-width:60%"></i><b>${v}</b></div>`).join('')}</div>`},1050)};
 $('#rst').onclick=()=>{F.ind=F.aud=F.lv=F.hr=-1;F.dr.clear();S.pains.clear();fp=-1;sync();rules()};
-$('#cp').onclick=e=>copy(sum(),e.target);$('#bk6').onclick=()=>go(5);
+$('#cp').onclick=e=>copy(sum(),e.target);$('#bk6').onclick=()=>go(4);
 function book(){if(CFG.booking){window.open(CFG.booking,'_blank','noopener')}else modal('預約企業需求會議','尚未設定線上預約。請複製需求摘要，另行聯繫程曦資訊集團安排會議。',sum())}
-$('#bm').onclick=book;$('#c1').onclick=book;$('#c2').onclick=()=>go(5);$('#c3').onclick=()=>go(6);
+$('#bm').onclick=book;$('#c1').onclick=book;$('#c2').onclick=()=>go(4);$('#c3').onclick=()=>go(5);
 /* ===== 啟動 ===== */
-rScn(0);upd();rPl();rules();sync();go(0);
+rPl();rules();sync();go(0);
 </script></body></html>
